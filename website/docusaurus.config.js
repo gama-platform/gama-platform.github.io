@@ -110,9 +110,9 @@ module.exports = {
   themeConfig: {
     announcementBar: {
       // Change the ID for new announcement
-      id: "GamaDays2026",
+      id: "Gama202612",
       content:
-        '📢 <strong>GAMA Days 2026</strong> — Nov 23–25 (free): <a href="/gama-days-2026"><u>attend online</u></a>📢',
+        '📢 <strong>GAMA 2026-12 is out!</strong> Download it now !',
       backgroundColor: "#34709f",
       textColor: "#e3e3e3",
       isCloseable: true,
