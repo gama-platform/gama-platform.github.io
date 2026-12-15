@@ -1,0 +1,572 @@
+{
+  "main": [
+    {
+      "type": "category",
+      "label": "Home",
+      "link": {
+        "type": "doc",
+        "id": "Home"
+      },
+      "collapsed": "true",
+      "items": [
+        "Overview",
+        "Changelog",
+        {
+          "type": "category",
+          "label": "Migration Guide",
+          "link": {
+            "type": "doc",
+            "id": "Migrating-from-2025-06"
+          },
+          "collapsed": "true",
+          "items": [
+            "Migrating-plugins-from-2025-06",
+            "Preference-changes-2025-06-to-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Platform",
+      "link": {
+        "type": "doc",
+        "id": "PlatformDocumentation"
+      },
+      "collapsed": "true",
+      "items": [
+        {
+          "type": "category",
+          "label": "Installation and Launching",
+          "link": {
+            "type": "doc",
+            "id": "InstallationAndLaunching"
+          },
+          "collapsed": "true",
+          "items": [
+            "Installation",
+            "Launching",
+            "Updating",
+            "InstallingPlugins"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Workspace, Projects and Models",
+          "link": {
+            "type": "doc",
+            "id": "WorkspaceProjectsAndModels"
+          },
+          "collapsed": "true",
+          "items": [
+            "NavigatingWorkspace",
+            "ChangingWorkspace",
+            "ImportingModels"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Editing Models",
+          "link": {
+            "type": "doc",
+            "id": "EditingModels"
+          },
+          "collapsed": "true",
+          "items": [
+            "GamlEditorGeneralities",
+            "GamlEditorToolbar",
+            "ValidationOfModels"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Running Experiments",
+          "link": {
+            "type": "doc",
+            "id": "RunningExperiments"
+          },
+          "collapsed": "true",
+          "items": [
+            "LaunchingExperiments",
+            "ExperimentsUserInterface",
+            "MenusAndCommands",
+            "ParametersView",
+            "InspectorsAndMonitors",
+            "Displays",
+            "BatchSpecific",
+            "ErrorsView",
+            "ExperimentAgent",
+            "InteractiveConsole",
+            "DesktopServer"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Running Headless",
+          "link": {
+            "type": "doc",
+            "id": "RunningHeadless"
+          },
+          "collapsed": "true",
+          "items": [
+            "HeadlessServer",
+            "HeadlessLegacy",
+            "HeadlessBatch"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Exporting models and projects",
+          "link": {
+            "type": "doc",
+            "id": "ExportingProjectsAsSimulationLaunchers"
+          },
+          "collapsed": "true",
+          "items": [
+            "PlayableModels",
+            "ProjectArchives"
+          ]
+        },
+        "Preferences",
+        "PlatformAgent",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Learn GAML step by step",
+      "link": {
+        "type": "doc",
+        "id": "LearnGAMLStepByStep"
+      },
+      "collapsed": "true",
+      "items": [
+        {
+          "type": "category",
+          "label": "Introduction",
+          "link": {
+            "type": "doc",
+            "id": "Introduction"
+          },
+          "collapsed": "true",
+          "items": [
+            "StartWithGAML",
+            "ModelOrganization",
+            "BasicProgrammingConceptsInGAML"
+          ]
+        },
+        "ManipulateBasicSpecies",
+        {
+          "type": "category",
+          "label": "Global Species",
+          "link": {
+            "type": "doc",
+            "id": "GlobalSpecies"
+          },
+          "collapsed": "true",
+          "items": [
+            "RegularSpecies",
+            "DefiningActionsAndBehaviors",
+            "InteractionBetweenAgents",
+            "AttachingSkills",
+            "Inheritance"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Defining Advanced Species",
+          "link": {
+            "type": "doc",
+            "id": "DefiningAdvancedSpecies"
+          },
+          "collapsed": "true",
+          "items": [
+            "GridSpecies",
+            "GraphSpecies",
+            "MirrorSpecies",
+            "MultiLevelArchitecture"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Defining GUI Experiment",
+          "link": {
+            "type": "doc",
+            "id": "DefiningGUIExperiment"
+          },
+          "collapsed": "true",
+          "items": [
+            "DefiningParameters",
+            "DefiningDisplaysGeneralities",
+            "DefiningCharts",
+            "DefiningMonitorsAndInspectors",
+            "DefiningExportFiles",
+            "DefiningUserInteraction"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Classes and Objects",
+          "link": {
+            "type": "doc",
+            "id": "ClassDefinition"
+          },
+          "collapsed": "true",
+          "items": [
+            "ClassDefinition_step1",
+            "ClassDefinition_step2",
+            "ClassDefinition_step3",
+            "ClassDefinition_step4",
+            "ClassDefinition_step5"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Exploring Models",
+          "link": {
+            "type": "doc",
+            "id": "ExploringModels"
+          },
+          "collapsed": "true",
+          "items": [
+            "RunSeveralSimulations",
+            "BatchExperiments",
+            "ExplorationMethods"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Optimizing Models",
+          "link": {
+            "type": "doc",
+            "id": "OptimizingModelsSection"
+          },
+          "collapsed": "true",
+          "items": [
+            "RuntimeConcepts",
+            "AnalysingCodePerformance",
+            "OptimizingModels"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Multi-Paradigm Modeling",
+          "link": {
+            "type": "doc",
+            "id": "MultiParadigmModeling"
+          },
+          "collapsed": "true",
+          "items": [
+            "ControlArchitecture",
+            "DifferentialEquations"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Recipes",
+      "link": {
+        "type": "doc",
+        "id": "Recipes"
+      },
+      "collapsed": "true",
+      "items": [
+        "ManipulateOSMDatas",
+        "CleaningGISData",
+        "Diffusion",
+        "UsingDatabase",
+        "UsingDataframes",
+        "UsingFIPAACL",
+        "Using-BEN-simple-bdi",
+        "UsingDrivingSkill",
+        "ManipulateDates",
+        "ManipulateLight",
+        "Comodel",
+        "Save-and-restore-simulations",
+        "UsingNetwork",
+        "Writing_Tests",
+        "Ensure-model-reproducibility",
+        {
+          "type": "category",
+          "label": "Going further with extensions",
+          "link": {
+            "type": "doc",
+            "id": "Using-extensions"
+          },
+          "collapsed": "true",
+          "items": [
+            "CallingR",
+            "G__GraphicalEditor",
+            "Using_Git"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "GAML References",
+      "link": {
+        "type": "doc",
+        "id": "GamlReference"
+      },
+      "collapsed": "true",
+      "items": [
+        "BuiltInSpecies",
+        "BuiltInSkills",
+        "BuiltInArchitectures",
+        "Statements",
+        "DataTypes",
+        "FileTypes",
+        "ExtensionStats",
+        "ExtensionSound",
+        "ExtensionBDI",
+        "BuiltInFIPA",
+        {
+          "type": "category",
+          "label": "Expressions",
+          "link": {
+            "type": "doc",
+            "id": "Expressions"
+          },
+          "collapsed": "true",
+          "items": [
+            "Literals",
+            "UnitsAndConstants",
+            "PseudoVariables",
+            "VariablesAndAttributes",
+            "OperatorsDefinition",
+            "OperatorsAA",
+            "OperatorsBC",
+            "OperatorsDH",
+            "OperatorsIM",
+            "OperatorsNR",
+            "OperatorsSZ"
+          ]
+        },
+        "Exhaustive-list-of-GAMA-Keywords"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Developing GAMA",
+      "link": {
+        "type": "doc",
+        "id": "developingGAMA"
+      },
+      "collapsed": "true",
+      "items": [
+        "InstallingDevVersion",
+        {
+          "type": "category",
+          "label": "Introduction to GAMA Java API",
+          "link": {
+            "type": "doc",
+            "id": "Introduction-To-Gama-Java-API"
+          },
+          "collapsed": "true",
+          "items": [
+            "GamaArchitecture",
+            "DevelopingIScope"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Developing Extensions",
+          "link": {
+            "type": "doc",
+            "id": "DevelopingExtensions"
+          },
+          "collapsed": "true",
+          "items": [
+            "Developing-Plugins",
+            "DevelopingSkills",
+            "DevelopingStatements",
+            "DevelopingOperators",
+            "DevelopingTypes",
+            "DevelopingSpecies",
+            "DevelopingControlArchitectures",
+            "DevelopingIndexAnnotations"
+          ]
+        },
+        "UsingGamaFlags",
+        "ExportPluginTechnicalDocumentation",
+        "CreatingAReleaseOfGama",
+        "Documentation",
+        "DesktopStartup"
+      ]
+    }
+  ],
+  "tuto": [
+    "Tutorials",
+    {
+      "type": "category",
+      "label": "Predator Prey",
+      "link": {
+        "type": "doc",
+        "id": "PredatorPrey"
+      },
+      "collapsed": "true",
+      "items": [
+        "PredatorPrey_step1",
+        "PredatorPrey_step2",
+        "PredatorPrey_step3",
+        "PredatorPrey_step4",
+        "PredatorPrey_step5",
+        "PredatorPrey_step6",
+        "PredatorPrey_step7",
+        "PredatorPrey_step8",
+        "PredatorPrey_step9",
+        "PredatorPrey_step10",
+        "PredatorPrey_step11",
+        "PredatorPrey_step12",
+        "PredatorPrey_step13"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Road Traffic",
+      "link": {
+        "type": "doc",
+        "id": "RoadTrafficModel"
+      },
+      "collapsed": "true",
+      "items": [
+        "RoadTrafficModel_step1",
+        "RoadTrafficModel_step2",
+        "RoadTrafficModel_step3",
+        "RoadTrafficModel_step4",
+        "RoadTrafficModel_step5",
+        "RoadTrafficModel_step6",
+        "RoadTrafficModel_step7"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Incremental Model",
+      "link": {
+        "type": "doc",
+        "id": "IncrementalModel"
+      },
+      "collapsed": "true",
+      "items": [
+        "IncrementalModel_step1",
+        "IncrementalModel_step2",
+        "IncrementalModel_step3",
+        "IncrementalModel_step4",
+        "IncrementalModel_step5",
+        "IncrementalModel_step6",
+        "IncrementalModel_step7"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Luneray's flu",
+      "link": {
+        "type": "doc",
+        "id": "LuneraysFlu"
+      },
+      "collapsed": "true",
+      "items": [
+        "LuneraysFlu_step1",
+        "LuneraysFlu_step2",
+        "LuneraysFlu_step3",
+        "LuneraysFlu_step4",
+        "LuneraysFlu_step5",
+        "LuneraysFlu_step6"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "BDI Agents",
+      "link": {
+        "type": "doc",
+        "id": "BDIAgents"
+      },
+      "collapsed": "true",
+      "items": [
+        "BDIAgents_step1",
+        "BDIAgents_step2",
+        "BDIAgents_step3",
+        "BDIAgents_step4",
+        "BDIAgents_step5"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Forager RL",
+      "link": {
+        "type": "doc",
+        "id": "ForagerRL"
+      },
+      "collapsed": "true",
+      "items": [
+        "ForagerRL_step1",
+        "ForagerRL_step2",
+        "ForagerRL_step3",
+        "ForagerRL_step4",
+        "ForagerRL_step5",
+        "ForagerRL_step6",
+        "ForagerRL_step7",
+        "ForagerRL_step8",
+        "ForagerRL_step9",
+        "ForagerRL_step10",
+        "ForagerRL_step11",
+        "ForagerRL_step12",
+        "ForagerRL_step13",
+        "ForagerRL_step14",
+        "ForagerRL_step15",
+        "ForagerRL_step16"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "SIR Analysis",
+      "link": {
+        "type": "doc",
+        "id": "SIRAnalysis"
+      },
+      "collapsed": "true",
+      "items": [
+        "SIRAnalysis_step1",
+        "SIRAnalysis_step2",
+        "SIRAnalysis_step3",
+        "SIRAnalysis_step4",
+        "SIRAnalysis_step5",
+        "SIRAnalysis_step6",
+        "SIRAnalysis_step7"
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "type": "category",
+      "label": "Community",
+      "link": {
+        "type": "doc",
+        "id": "Community"
+      },
+      "collapsed": "true",
+      "items": [
+        "Team",
+        "Projects",
+        "References",
+        "TrainingSession"
+      ]
+    },
+    "OlderVersions",
+    {
+      "type": "category",
+      "label": "Resources",
+      "link": {
+        "type": "generated-index"
+      },
+      "collapsed": "true",
+      "items": [
+        "Resources_TrainingVideos",
+        "PreviousConferences",
+        "Pedagogical-Materials"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 const { themes: prismThemes } = require("prism-react-renderer");
 
-const LATEST_VERSION = "2025-06";
-const DOWNLOAD_VERSION = "2025.06.4"
+const LATEST_VERSION = "2026-12";
+const DOWNLOAD_VERSION = "2026.12.1"
 
 // @gama-platform/prism-gaml only defines colors for GAML-specific and a
 // handful of generic token types (string, keyword, comment, ...), so any
