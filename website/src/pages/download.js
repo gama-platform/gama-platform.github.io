@@ -116,14 +116,14 @@ export default function Download() {
             </div>
             <div className="blockContent">
               <Button
-                href={`https://github.com/gama-platform/gama/releases/download/${siteConfig.customFields.downloadVersion}/${siteConfig.customFields.zipName}_MacOS_M1_with_JDK.dmg`}
+                href={`https://github.com/gama-platform/gama/releases/download/${siteConfig.customFields.downloadVersion}/${siteConfig.customFields.zipName}_MacOS_Silicon_with_JDK.dmg`}
                 buttonColor="outline button-dyn-color"
                 col="12"
               >
                 macOS Apple Silicon
               </Button>
               <Button
-                href={`https://github.com/gama-platform/gama/releases/download/${siteConfig.customFields.downloadVersion}/${siteConfig.customFields.zipName}_MacOS_with_JDK.dmg`}
+                href={`https://github.com/gama-platform/gama/releases/download/${siteConfig.customFields.downloadVersion}/${siteConfig.customFields.zipName}_MacOS_Intel_with_JDK.dmg`}
                 buttonColor="outline button-dyn-color"
                 col="12"
               >
