@@ -1523,7 +1523,7 @@ bindings.
 5. Review inherited overrides, local name collisions and qualified accesses that still
    assume an agent attribute.
 
-See the [changelog entry](Changelog#draft-follow-up-persistent-output-presentation-locals)
+See the [changelog entry](Changelog#persistent-output-presentation-locals)
 for the complete change.
 
 ## Execution controls: `pause`, `resume` and `paused`
@@ -1933,7 +1933,7 @@ name refers to a declared field, grid or file; an unknown name is an undefined-v
 **SQL results are dataframes** (`gama.extension.database`, including `AgentDB`). `select` no longer
 returns `[column names, column types, rows]`, and `insert` replaces `columns:` / `values:` with a single
 `data:` argument (a positional list, a named map, or a dataframe for batch insertion). `create ... from:`
-on SQL results uses column names.
+on SQL results uses column names. The former `list2Matrix` action is removed. Use `matrix(result)` for cell values, and `result.keys` for the column names; the matrix cast does not carry the original column metadata.
 
 ```gaml
 // Before
@@ -1969,7 +1969,7 @@ uses of `length`, `at`, `index_of`, `last_index_of` and `copy_between`.
 
 **Matrices and statistics:** `append_horizontally` now appends columns. Use `append_vertically`
 if the intended result is concatenated rows. Pearson `correlation` has been corrected; review
-expected results and thresholds that depended on the former calculation.
+expected results and thresholds that depended on the former calculation. Replace `morrisAnalysis(path, nb_levels, nb_parameters)` with `morris_analysis(path, nb_levels, nb_parameters)` and `sobolAnalysis(path, report_path, nb_parameters)` with `sobol_analysis(path, report_path, nb_parameters)`. The first argument can now also be a column map or matrix.
 
 **Random reproducibility:** assigning `rng_usage` now resets and advances the generator to an
 **absolute** raw-draw position instead of advancing relative to its current position. This does
@@ -2031,7 +2031,7 @@ installation, follow [workspace repair](Troubleshooting#repair-a-workspace-after
 These additions do not change existing models. Adopt them when they suit a model:
 
 - **Classes and objects.** GAML now supports **`class`** (a lightweight, purely data-oriented structure with no lifecycle or spatial footprint) alongside the existing **`species`** (full agents with location, shape, and scheduling). See the
-  [changelog](Changelog#gaml-language-and-compiler-classes-and-objects) for details.
+  [changelog](Changelog#classes-and-objects) for details.
 - **Persistent shell contexts.** The built-in `context` class keeps a shell alive between
   `command(string, context)` calls, preserving its directory and variables:
 
@@ -2051,7 +2051,7 @@ These additions do not change existing models. Adopt them when they suit a model
 - **Previous versions.** Open **Versions...** from a file's navigator context menu, or **Show
   versions** from the GAML editor's options menu, to compare or restore saved versions of a
   model. The former **Local history...** item is renamed. See the
-  [changelog](Changelog#major-addition-previous-versions-for-model-editing).
+  [changelog](Changelog#previous-versions-of-models).
 - **Platform-agent operations.** The built-in `gama` agent can inspect and change preferences, open
   experiments, run tests and validate models. See [the platform agent](PlatformAgent).
 
