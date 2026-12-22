@@ -149,28 +149,7 @@ export default function Download() {
             </div>
           </div>
         </div>
-        <div style={{ marginBottom: "3em", marginTop: "3em" }}>
-          <h2>
-            This major release of GAMA contains many new features and fixes,
-            including:
-          </h2>
-
-          <ul>
-            <li>
-              A significantly <strong>improved user interface</strong> with a more informative status bar, better theming, and enhanced navigation and parameter views.
-            </li>
-            <li>
-              A more robust and feature-rich <strong>gama-server</strong> with improved stability and new commands for better external integration.
-            </li>
-            <li>
-              Substantial performance optimizations and memory leak fixes, leading to <strong>faster and more stable simulations</strong>.
-            </li>
-            <li>
-              Expanded data manipulation capabilities with <strong>new operators</strong> and more <strong>efficient file handling</strong>.
-            </li>
-          </ul>
-        </div>
-
+                  
         <div className="row" style={{ textAlign: "center" }}>
           <Button href={`/wiki/Changelog`} col="4" buttonColor="warning">
             What's new?
