@@ -72,7 +72,7 @@ function Home() {
                 <div className="margin-vert--lg text--center">
                   <h2 className={styles.sectionDarkTitle}>
                     <a style={{ color: "white" }} href="/download">
-                      Version 2025-06 of GAMA has been released
+                      Version 2026-12 of GAMA has been released
                     </a>
                   </h2>
                 </div>
