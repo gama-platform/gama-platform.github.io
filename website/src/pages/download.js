@@ -171,7 +171,7 @@ export default function Download() {
           <Button col="4" />
           <Button col="4" />
           <Button
-            href={`https://docs.google.com/document/d/1n4-l6VmqSi6lFPyhdeCnowK9pG5gM773/edit?usp=sharing&ouid=101392264667256926559&rtpof=true&sd=true`}
+            href={`https://docs.google.com/document/d/1vdDm49vLfijW9Yz3detSWrkurVBEKQPy/edit?usp=sharing&ouid=101417358265768232155&rtpof=true&sd=true`}
             col="4"
             buttonColor="primary"
           >
