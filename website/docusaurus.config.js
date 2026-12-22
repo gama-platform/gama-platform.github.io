@@ -112,7 +112,7 @@ module.exports = {
       // Change the ID for new announcement
       id: "Gama202612",
       content:
-        '📢 <strong>GAMA 2026-12 is out!</strong> Download it now !',
+        '📢 <strong>GAMA 2026-12 is out!</strong> <a href="/download">Download it now !</a>',
       backgroundColor: "#34709f",
       textColor: "#e3e3e3",
       isCloseable: true,
