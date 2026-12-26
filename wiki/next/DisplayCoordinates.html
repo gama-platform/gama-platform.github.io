@@ -1,0 +1,850 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-DisplayCoordinates" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Explicit display-layer coordinates | GAMA Platform</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://gama-platform.org/resources/images/general/GamaPlatform.png /><meta data-rh=true name=twitter:image content=https://gama-platform.org/resources/images/general/GamaPlatform.png /><meta data-rh=true property=og:url content=https://gama-platform.org/wiki/next/DisplayCoordinates /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-default-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-default-current /><meta data-rh=true property=og:title content="Explicit display-layer coordinates | GAMA Platform"/><meta data-rh=true name=description content="Use coordinates #screen for"/><meta data-rh=true property=og:description content="Use coordinates #screen for"/><link data-rh=true rel=icon href=/img/gama-logo.png /><link data-rh=true rel=canonical href=https://gama-platform.org/wiki/next/DisplayCoordinates /><link data-rh=true rel=alternate href=https://gama-platform.org/wiki/next/DisplayCoordinates hreflang=en /><link data-rh=true rel=alternate href=https://gama-platform.org/wiki/next/DisplayCoordinates hreflang=x-default /><link data-rh=true rel=preconnect href=https://MWUOLTL2EG-dsn.algolia.net crossorigin=anonymous /><link rel=search type=application/opensearchdescription+xml title="GAMA Platform" href=/opensearch.xml><link rel=preconnect href=https://gama-platform.goatcounter.com><script async src=//gc.zgo.at/count.js data-goatcounter=https://gama-platform.goatcounter.com/count></script><link rel=stylesheet href=https://use.fontawesome.com/releases/v6.1.1/css/all.css><link rel=stylesheet href=/assets/css/styles.60430821.css /><script src=/assets/js/runtime~main.9d5859e3.js defer></script><script src=/assets/js/main.b7b5cd77.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme-0c9")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}(),document.documentElement.setAttribute("data-announcement-bar-initially-dismissed",function(){try{return"true"===localStorage.getItem("docusaurus.announcement.dismiss-0c9")}catch(t){}return!1}())</script><div id=__docusaurus><link rel=preload as=image href=/img/gama-logo.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><div class="theme-announcement-bar announcementBar_mb4j" style=background-color:#34709f;color:#e3e3e3 role=banner><div class=announcementBarPlaceholder_vyr4></div><div class="content_knG7 announcementBarContent_xLdY">📢 <strong>GAMA 2026-12 is out!</strong> <a href=/download>Download it now !</a></div><button type=button aria-label=Close class="clean-btn close closeButton_CVFx announcementBarClose_gvF7"><svg viewBox="0 0 15 15" width=14 height=14><g stroke=currentColor stroke-width=3.1><path d="M.75.75l13.5 13.5M14.25.75L.75 14.25"/></g></svg></button></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/><div class=navbar__logo><img src=/img/gama-logo.png alt="" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/img/gama-logo.png alt="" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">GAMA Platform</b></a><a class="navbar__item navbar__link" href=/wiki/next/Home>Documentation</a><a class="navbar__item navbar__link" href=/wiki/next/Tutorials>Tutorials</a><a class="navbar__item navbar__link" href=/wiki/next/Community>Community</a><a class="navbar__item navbar__link" href=/download>Download</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href=https://github.com/gama-platform/gama target=_blank rel="noopener noreferrer" class="navbar__item navbar__link"><i class="fab fa-github" style="font-size: 24px;"></i></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><button type=button class="DocSearch DocSearch-Button" aria-label="Search (Meta+k)" aria-keyshortcuts=Meta+k><span class=DocSearch-Button-Container><svg width=20 height=20 class=DocSearch-Search-Icon viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=8 stroke=currentColor fill=none stroke-width=1.4 /><path d="m21 21-4.3-4.3" stroke=currentColor fill=none stroke-linecap=round stroke-linejoin=round /></svg><span class=DocSearch-Button-Placeholder>Search</span></span><span class=DocSearch-Button-Keys></span></button></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><main class="docMainContainer_TBSr docMainContainerEnhanced_lQrH"><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class="theme-doc-version-banner alert alert--warning margin-bottom--md" role=alert><div>This is unreleased documentation for <!-- -->GAMA Platform<!-- --> <b>🚧 Alpha 🚧</b> version.</div><div class=margin-top--md>For up-to-date documentation, see the <b><a href=/wiki/DisplayCoordinates>latest version</a></b> (<!-- -->2026-12<!-- -->).</div></div><div class=docItemContainer_Djhp><article><span class="theme-doc-version-badge badge badge--secondary">Version: 🚧 Alpha 🚧</span><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Explicit display-layer coordinates</h1></header><p>Use <code>coordinates: #world</code> for a spatial layer and <code>coordinates: #screen</code> for
+a viewport-attached panel. Use <code>referential:</code> only when a graphics or overlay
+layer's drawings need a different coordinate system from its frame. These
+are layer facets, not display facets.</p>
+<p>For the historical development audit and roadmap, see
+<a class="" href=/wiki/next/DisplayCoordinateDevelopmentNotes>Display-coordinate development notes</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=graphics-the-worlds-aspect-or-a-screen-information-layer>Graphics: the world's aspect or a screen information layer<a href=#graphics-the-worlds-aspect-or-a-screen-information-layer class=hash-link aria-label="Direct link to Graphics: the world's aspect or a screen information layer" title="Direct link to Graphics: the world's aspect or a screen information layer" translate=no>​</a></h2>
+<p><strong>A <code>graphics</code> layer is not inherently an overlay.</strong> It is a free drawing
+layer, conceptually the <strong>aspect of the world</strong>: it lets the model draw
+geometry, images and text without introducing a species just for their
+appearance. Its normal role is spatial: backgrounds, world boundaries,
+routes, annotations and other drawings that belong to the simulation.
+For that role, use <code>coordinates: #world</code>, which is also the default.
+Drawings use model units and follow the world camera when it pans, zooms
+or rotates.</p>
+<p>The same layer is also useful for information that belongs to the <strong>display
+rather than the world</strong>: a title, legend, status panel or other HUD.
+For that role, explicitly use <code>coordinates: #screen</code>. The frame stays
+attached to the viewport and its drawings use screen coordinates by default,
+just like a screen overlay. Choosing <code>graphics</code> does not force information
+into world coordinates, and choosing <code>#screen</code> does not make the information
+part of the simulated world.</p>
+<table><thead><tr><th>What the drawings represent<th>Recommended graphics placement<th>Camera behavior<tbody><tr><td>The world's appearance, spatial annotations or model geometry<td><code>coordinates: #world</code> (default)<td>Follows the world camera<tr><td>Information for the viewer, independent of world position<td><code>coordinates: #screen</code><td>Stays attached to the viewport</table>
+<p>Both roles can coexist in one display:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">display</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>world_and_information</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>title:</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"World and information"</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token comment" style=color:rgb(63,127,95);font-style:italic>// The world's aspect: positions and lengths are model units.</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">graphics</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"World appearance"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#world</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>world</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">.</span><span class="token variable" style=color:rgb(28,125,180)>shape</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#lightgray</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>border:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#gray</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token operator" style=color:rgb(46,93,78);font-style:bold>circle</span><span class="token punctuation" style=color:#393A34>(</span><span class="token number" style=color:rgb(125,125,125)>5</span><span class="token punctuation" style=color:#393A34>)</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#blue</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token comment" style=color:rgb(63,127,95);font-style:italic>// Viewer information: this panel stays fixed while the world moves.</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">graphics</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Status"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#screen</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>280</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>72</span><span class="token plain">}</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token facet" style=color:rgb(154,72,71)>background:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#white</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>border:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#gray</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Simulation status"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>26</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#black</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token punctuation" style=color:#393A34>(</span><span class="token string" style=color:rgb(116,167,251)>"Cycle: "</span><span class="token plain"> + </span><span class="token variable" style=color:rgb(28,125,180)>cycle</span><span class="token punctuation" style=color:#393A34>)</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>54</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#blue</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p>Decide from the <strong>meaning of the drawing</strong>, not whether it contains text:
+a label marking a world location belongs in world graphics, whereas a
+numerical status readout belongs in screen graphics or a screen overlay.
+Do not compensate for camera movement using hand-written <code>#px</code> conversions
+when the intended role is a fixed screen information layer.</p>
+<p><code>graphics coordinates: #screen</code> and <code>overlay</code> therefore overlap in their
+information-display role, but are not interchangeable in every respect.
+Graphics defaults to world placement; overlay defaults to screen placement.
+Multiple named graphics layers can organize separate information panels,
+whereas a display supports one overlay. When either has screen placement
+and <code>referential: #world</code>, graphics fits world contents using independent
+X/Y scales, while overlay uses a uniform fit. These distinctions concern
+layer behavior, not a rule that only overlays may draw screen information.
+See <strong>Placement versus contents</strong> for that less common mixed case.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=runnable-examples>Runnable examples<a href=#runnable-examples class=hash-link aria-label="Direct link to Runnable examples" title="Direct link to Runnable examples" translate=no>​</a></h2>
+<p>The following models are in <strong>Recipes / Visualization</strong>. Start with
+<code>Display Coordinates.gaml</code>, then open the focused recipes. Except for the
+default-mode comparison, the experiments provide inherited Java2D and
+OpenGL displays using the same declarations. OpenGL4 comparisons are grouped
+in the dedicated <code>OpenGL Comparison - ...</code> models listed below. Give each display
+enough room (approximately 600 by 450 logical pixels) to read the panels;
+fixed-pixel panels intentionally do not shrink to fit a smaller viewport.
+The rendering comparison separates its fixed text panel from world-space
+extrusion so that the panel does not hide the objects being inspected.</p>
+<p>Chart-bearing library displays now explicitly use <code>renderer: 3d</code> rather than
+Java2D, including mixed chart/image/mesh panels and the full-chart-frame
+example. Existing OpenGL and OpenGL4 displays retain their backends.
+Historical display names such as <code>"Java2D"</code> are kept so <code>parent:</code> references
+remain valid; for chart-bearing examples, these names no longer identify the
+backend. Examples without charts retain their Java2D/OpenGL comparisons.</p>
+<table><thead><tr><th>Model<th>Experiments and questions to explore<tbody><tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates</a><td>Overview: one moving blue marker in the world and mini-map, a fixed screen HUD and a chart of the marker's world X<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Placement.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Placement</a><td><code>1 - Viewport placement</code>: pixels, fractions and negative offsets; <code>2 - Defaults versus explicit modes</code>: default graphics, explicit world/screen, default overlays and a world-content mini-map; <code>3 - Full frames by default</code>: omitted sizes on graphics, overlay and chart<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Units.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Units</a><td><code>Screen units and boundaries</code>: exactly 1, <code>1.0</code>, <code>0.5#px</code>, mixed rectangular sizes and intentional overflow<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Referentials.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Referentials</a><td><code>1 - Placement versus referential</code>: pixel drawings versus stretched or uniformly fitted world drawings; <code>2 - A spatial overlay</code>: world placement follows the camera<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Constants.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Constants</a><td><code>Contextual constants</code>: live screen/world values, stored values and independent viewports<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Mouse.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Mouse</a><td><code>Mouse in three referentials</code>: viewport, world and panel-local coordinates, including paired callback snapshots<tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Text.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Text</a><td><code>Font and anchor semantics</code>: one shared font object, nine anchors and fractional placement. Multiline and outline comparisons are in <code>OpenGL Comparison - Rendering.gaml</code><tr><td><a href=https://github.com/gama-platform/gama/blob/main/gama.library/models/Recipes/Visualization/models/Display%20Coordinates%20-%20Layers.gaml target=_blank rel="noopener noreferrer" class="">Display Coordinates - Layers</a><td><code>1 - Spatial layers</code>: world/screen copies of a grid and agents; <code>2 - Image mesh and chart</code>: screen rectangles around other layer types</table>
+<p>Resize one display without resizing the others, then zoom and pan the world.
+Screen frames must follow their own viewport, not the frontmost display;
+world drawings must continue to follow their camera. Run the simulation for
+the moving mini-map marker, input callbacks and evolving chart data.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=compatibility-and-defaults>Compatibility and defaults<a href=#compatibility-and-defaults class=hash-link aria-label="Direct link to Compatibility and defaults" title="Direct link to Compatibility and defaults" translate=no>​</a></h2>
+<p>Every coordinate-recipe experiment includes a <strong>What this demonstrates</strong>
+category in the Parameters view. It explains the purpose, interactions to try,
+expected visual results and intentional differences or limitations. These
+instructions remain available even when a display cannot render; source
+comments and on-screen captions provide additional detail rather than being
+the only explanation.</p>
+<p><code>coordinates:</code> selects the placement and size convention of a layer:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">graphics</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"World"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#world</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token operator" style=color:rgb(46,93,78);font-style:bold>circle</span><span class="token punctuation" style=color:#393A34>(</span><span class="token number" style=color:rgb(125,125,125)>10</span><span class="token punctuation" style=color:#393A34>)</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">overlay</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#screen</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.4</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>80</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Simulation information"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>24</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p>Both <code>#screen</code> and <code>#world</code> are string constants. The facet must be constant.
+It is available on graphics, overlay, species, agents, grid, mesh, image/picture
+and chart layers. The declaration, not the display backend, selects its meaning.</p>
+<p><strong>Only <code>#world</code> and <code>#screen</code> exist. There is no legacy/hybrid mode.</strong>
+Omitting the facet chooses a default by layer type:</p>
+<table><thead><tr><th>Layer<th>Default placement<th>Default contents<tbody><tr><td>Graphics<td><code>#world</code><td>Inherits placement<tr><td>Overlay<td><code>#screen</code><td>Inherits placement<tr><td>Species, agents, grid, mesh, image/picture<td><code>#world</code><td>World data/locations<tr><td>Chart<td><code>#screen</code><td>Chart-managed data and axes</table>
+<p>Layer frames, including overlays, default to <code>background: nil</code>: no background
+is painted behind their contents. Earlier overlays implicitly used black;
+specify <code>background: #black</code> to keep that appearance, or another colour for
+a visible panel. Display backgrounds and chart-background preferences are
+unchanged.</p>
+<p><code>referential:</code> is available on graphics and overlays and can be supplied
+without <code>coordinates:</code>. Thus <code>overlay referential: #world</code> is a screen-placed
+world-content mini-map. A graphics layer still needs <code>coordinates: #screen</code>
+before it can request screen contents.</p>
+<p>This is an intentional breaking change, not automatic interpretation of old
+models. A historical <code>size: {1,1}</code> no longer means full extent: omit <code>size:</code>
+for a full frame. Fractional spatial placements must be expressed in world
+units or explicitly select screen placement. Overlay intrinsic geometry
+sizes now mean pixels by default. See the migration section before adapting
+external models.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=screen-placement>Screen placement<a href=#screen-placement class=hash-link aria-label="Direct link to Screen placement" title="Direct link to Screen placement" translate=no>​</a></h2>
+<p>Screen placement uses the visible display viewport, not the world extent.
+The origin is the upper-left corner; X increases rightwards and Y downwards.
+Dimensions and positions are in logical display pixels, not physical monitor
+pixels. Camera movement, world zoom and world rotation do not move the frame.</p>
+<p>Each X/Y component is interpreted independently:</p>
+<table><thead><tr><th>Magnitude<th>Meaning<tbody><tr><td>Strictly less than 1<td>Fraction of the reference width or height<tr><td>At least 1<td>Logical pixels</table>
+<p>For positions, a negative component is measured from the opposite edge:
+<code>-20</code> is 20 pixels from the right/bottom and <code>-0.25</code> is three quarters of the
+way across/down the reference rectangle. This positions the layer's origin;
+it does not automatically subtract the layer width or apply an anchor.
+Layer sizes must be nonnegative and finite. Positions must be finite.</p>
+<p>Examples for an 800-by-600 viewport:</p>
+<table><thead><tr><th>Declaration<th>Pixel result<tbody><tr><td><code>position: {0.5, 20}</code><td><code>{400, 20}</code><tr><td><code>position: {-20, -0.25}</code><td><code>{780, 450}</code><tr><td><code>size: {0.25, 100}</code><td><code>{200, 100}</code><tr><td><code>size: {1, 1}</code> or <code>size: {1.0, 1.0}</code><td><code>{1, 1}</code></table>
+<p>Integer and floating-point spellings have the same meaning: point components
+are stored as doubles. <strong>Exactly 1 is one pixel, not the whole extent.</strong>
+When <code>size:</code> is omitted, the frame has the full viewport dimensions.
+To explicitly request those dimensions, write
+<code>size: {#display_width, #display_height}</code>.
+The rectangle is reevaluated when the layer refreshes. A frozen layer still
+follows its existing refresh policy.</p>
+<p>The position's Z component is not an extra screen-depth coordinate. Screen
+layers are composited using display-layer ordering. Do not use world Z values
+to position a HUD relative to the camera.
+In OpenGL, only the final projected depth of screen contents is flattened.
+Agent elevation, mesh heights and extrusion therefore do not cause near/far
+clipping. Object-level 3D transforms are still applied before projection;
+this does not introduce depth sorting within a screen layer.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=world-placement>World placement<a href=#world-placement class=hash-link aria-label="Direct link to World placement" title="Direct link to World placement" translate=no>​</a></h2>
+<p>In <code>coordinates: #world</code> (including the spatial-layer default), every X/Y component of <code>position:</code> and
+<code>size:</code> is a model-unit value. There is no fraction threshold, and a negative
+position remains a negative world displacement, not an opposite-edge offset.
+For example, <code>{0.5, 1}</code> means half a world unit and one world unit.</p>
+<p>An omitted size covers the environment's world extent. Spatial contents retain
+their normal model coordinates, camera transforms and renderer-specific 3D
+behavior. An explicitly world-positioned overlay is a spatial graphics layer:
+unlike a traditional overlay, it follows the world camera.
+For both OpenGL backends, the bookkeeping pixel rectangle uses the world's
+aspect-ratio fit within the logical viewport, multiplied by <code>#zoom</code>. It is not
+the projected bounding box of the visible scene: panning and camera rotation
+do not make its dimensions negative. The drawings themselves still follow
+the camera projection.</p>
+<p>In orthographic OpenGL displays, depth follows the camera just as it does in
+perspective displays: a surface closer to the camera obscures a more distant
+one. This corrects the reversed depth order previously used by the legacy
+OpenGL backend, so overlapping world geometry may appear in a different order.
+Screen layers remain independent of world depth.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=map-ordering-in-opengl>Map ordering in OpenGL<a href=#map-ordering-in-opengl class=hash-link aria-label="Direct link to Map ordering in OpenGL" title="Direct link to Map ordering in OpenGL" translate=no>​</a></h3>
+<p>For essentially flat maps, a display can use painter ordering:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">display</span><span class="token plain"> </span><span class="token type_statement" style=color:rgb(127,0,85);font-style:bold>map </span><span class="token facet" style=color:rgb(154,72,71)>renderer:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>opengl</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>map_order:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>true</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token comment" style=color:rgb(63,127,95);font-style:italic>// Layers and their drawings are composited in their existing traversal order.</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p><code>map_order:</code> is a boolean display facet, evaluated when the display is
+initialized and refreshed if its expression changes. It applies to both
+OpenGL backends, independently of camera or projection. When omitted, the
+display uses the <strong>In OpenGL, draw world layers in map order</strong> rendering
+preference; its factory default is <code>false</code>. An explicit <code>true</code> or <code>false</code>
+overrides that preference for the display. Java2D is unaffected.</p>
+<p>In map order, visible world layers, traces and drawings are composited in
+their normal traversal order with world depth testing and writes disabled.
+Later fragments cover or blend over earlier ones, regardless of elevation;
+no artificial world-layer or object Z offsets are applied. Screen layers keep
+their existing ordering. Layer transforms, camera projection and actual model
+coordinates are unchanged. Geometry can still be clipped by the camera.
+This is intended for flat maps, not general 3D: faces and mesh cells within
+one drawing also follow submission order rather than spatial depth.</p>
+<p>OpenGL4 picking uses the same traversal order and ignores alpha-cutout pixels.
+Legacy OpenGL picking selects the last hit in its 4-by-4 selection region;
+its selection mode does not test texture alpha, so it can select through a
+transparent texture area.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=static-layers-and-visibility>Static layers and visibility<a href=#static-layers-and-visibility class=hash-link aria-label="Direct link to Static layers and visibility" title="Direct link to Static layers and visibility" translate=no>​</a></h3>
+<p>In both OpenGL backends, a layer with <code>refresh: false</code> is <strong>static</strong>, but it
+can still be hidden and shown. <code>refresh:</code> controls whether its drawings are
+recomputed on every display update; <code>visible:</code> controls whether the layer is
+shown. The two facets are independent:</p>
+<ul>
+<li class="">If the layer starts visible, its drawings are built on its first visible update.
+If it starts hidden, they are built when it is first shown.</li>
+<li class="">While it remains visible, the drawings are retained rather than recomputed
+on every update. Changes to agents or variables used by the drawings do not
+automatically appear.</li>
+<li class="">Hiding the layer does not rebuild it. Each later <strong>hidden-to-visible</strong>
+transition recomputes its drawings once using the current model state, then
+retains them again. An explicit display redraw can also rebuild it.</li>
+</ul>
+<p>For example, <code>show_routes</code> can be a global boolean controlled by an event or
+an experiment parameter:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">display</span><span class="token plain"> </span><span class="token type_statement" style=color:rgb(127,0,85);font-style:bold>map </span><span class="token facet" style=color:rgb(154,72,71)>renderer:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>opengl</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token type_statement" style=color:rgb(127,0,85);font-style:bold>species </span><span class="token variable" style=color:rgb(28,125,180)>route</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">aspect</span><span class="token punctuation" style=color:#393A34>:</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">default</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>refresh:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>false</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>visible:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>show_routes</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p>Changing <code>show_routes</code> hides or shows the whole layer. The layer menu can also
+hide or show it; choosing a visibility in the menu replaces the layer's
+<code>visible:</code> expression with that chosen constant, so the expression no longer
+controls it. For independently toggled content, use separate layers with
+separate <code>visible:</code> expressions. A condition <em>inside</em> an aspect is evaluated
+when the static layer is rebuilt, but changing that condition alone does not
+change the layer's visibility or trigger a rebuild.</p>
+<p>This can save the cost of repeatedly evaluating aspects and constructing
+drawings for large, mostly unchanged layers. Showing one can still be expensive,
+and static layers do not eliminate the cost of rendering their contents.
+Use <code>refresh: true</code> if contents must follow model changes while visible.
+<code>refresh:</code> defaults to <code>true</code> for most layers and <code>false</code> for image layers.
+Java2D continues to redraw layers rather than retaining them this way.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=cpu-side-display-preparation>CPU-side display preparation<a href=#cpu-side-display-preparation class=hash-link aria-label="Direct link to CPU-side display preparation" title="Direct link to CPU-side display preparation" translate=no>​</a></h3>
+<p>Preparing an OpenGL scene runs aspects and drawing expressions on the CPU,
+normally during the simulation's output update. It is separate from the rendering
+thread's scene playback. Faster GPU submission does not remove the cost of
+evaluating an aspect for every agent.</p>
+<p>Both OpenGL backends automatically use renderer-owned unit geometry for eligible
+direct <code>draw circle(r)</code>, <code>draw sphere(r)</code>, <code>draw square(s)</code> and <code>draw cube(s)</code>
+statements, and for corresponding default agent appearances. Each drawing records
+its current position, scale and appearance rather than constructing a new JTS
+polygon. Arguments and dynamic facets are still evaluated on each draw, in their
+existing order. The implicit center remains the current agent's location;
+<code>at:</code>, <code>size:</code>, <code>rotate:</code>, <code>depth:</code>, colors, lighting, outlines and picking retain
+their meanings and units. A primitive operator used elsewhere in a model still
+returns a normal geometry.</p>
+<p>The direct-draw optimization applies to the built-in one-argument operators.
+Composite geometry expressions, explicit textures or arrow facets, and the
+experimental <strong>Only display visible agents in OpenGL</strong> preference retain the
+ordinary geometry path. Java2D also retains that path. These fallbacks do not
+skip expressions or change the number of random evaluations.</p>
+<p>Constant, context-independent drawing facets can reuse their converted values.
+Pixel-dependent, time-dependent and agent-dependent expressions remain live.
+Screen-relative positions and lengths are resolved against the current viewport
+on every draw even when their underlying values are constant. Drawing data is
+owned by each graphics instance, so displays sharing an aspect do not share its
+mutable facet evaluation state.</p>
+<p>Draw-only aspects avoid execution-result wrappers for their child draws and
+unnecessary empty draw scopes. Aspects containing other statements retain the
+general interpreter path, including assignments, actions and control flow.
+Neither path runs aspects in parallel or suppresses their side effects.</p>
+<p>Dynamic, untraced OpenGL layers can reuse retired scene/list storage. Grid
+elevation expressions still run once per cell on each refresh, but their output
+arrays can reuse storage owned by the scene being built. A scene's storage is
+not recycled while it is being displayed; static layers and traces do not borrow
+these elevation arrays. Layer attribute evaluation still precedes visibility and
+static-content checks, preserving existing evaluation timing.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=evaluated-drawing-commands-and-renderer-ownership>Evaluated drawing commands and renderer ownership<a href=#evaluated-drawing-commands-and-renderer-ownership class=hash-link aria-label="Direct link to Evaluated drawing commands and renderer ownership" title="Direct link to Evaluated drawing commands and renderer ownership" translate=no>​</a></h3>
+<p>For both OpenGL backends, collection records evaluated drawing commands rather
+than interpreting their geometry immediately. Ordinary geometry coordinates are
+copied once to isolate the displayed frame from later model mutations; no GAML
+expression or execution scope is stored in these commands. Winding normalization,
+arrowhead construction, object transforms and geometric-center calculations are
+performed by the rendering consumer. Multipart geometry retains its historical
+constituent winding. Eligible spheres and cubes use their known scalar dimensions
+directly; flat circle/square support geometry is created lazily by the renderer.</p>
+<p>Image support rectangles, grid-border geometry, multiline splitting and font
+metrics are also deferred until scene playback. Text still uses the same line
+spacing, anchor and logical-pixel/model-unit conversion, including gaps left by
+empty lines; empty lines do not consume an object-depth increment. Layout is
+cached with its captured drawing, as before for retained/static drawings.
+The coordinate defaults, reference frames and units described above are unchanged.</p>
+<p>Drawing attributes capture mutable locations, sizes, axes, text anchors and mesh
+dimensions without changing their picking identity. Each collected layer/trace
+captures its coordinate system, pixel rectangle, frame colors, selectability and
+refresh/trace settings. UI visibility remains live, so hiding an already collected
+layer still takes effect immediately. Layer transparency is evaluated during the
+normal layer refresh, not again when a renderer requests its background color.
+This deliberately removes redundant transparency-expression evaluations.</p>
+<p>Grid colors are captured as one packed ARGB array rather than updating an
+intermediate reusable image during collection. The renderer wraps the owned
+array as an image and performs texture conversion/upload. Mutable non-file image
+providers are resolved and copied on the producer side; file-backed images and
+animations keep their existing loading behavior. Ordinary mutable fields are
+copied before collection, while scene-owned grid-elevation buffers are transferred
+without another copy. Mesh smoothing, normals and sampling remain renderer work.
+These ownership copies are necessary CPU work, not work that can safely be moved
+onto a thread concurrently reading mutable model arrays.</p>
+<p>Java2D consumes the evaluated geometry command on its existing EDT painting path.
+It applies ordinary transforms during conversion to an AWT shape rather than
+building intermediate transformed JTS geometries. Arrows and artificial line
+depth still use renderer-side geometry realization after the Java2D transforms.
+Invalid polygon repair is retained when required; translating/rotating valid
+points and lines no longer uses a zero-distance polygon buffer that could erase
+them. Java2D aspect evaluation has not been moved to the simulation thread.</p>
+<p>The interface extension is opt-in for geometry commands and has adapters for
+existing graphics plugins. Plugins retaining drawing attributes asynchronously
+must provide an owning <code>snapshot()</code> implementation for their custom attributes.
+Existing synchronous drawing bounds and renderer picking interfaces are unchanged.
+For file assets, the producer resolves the drawing cache key and initial rotation
+once; renderer cache lookup no longer repeats contextual key resolution.
+Context-dependent GIS/OBJ/plugin loading and envelope discovery remain an explicit
+compatibility path using a detached services scope. That scope does not retain
+the producer's local frames, but it still shares root-agent services: this is not
+a claim that every third-party asset loader is scope-free.</p>
+<p>Aspects and GAML expressions still execute in their existing order and on their
+existing thread. Their assignments, actions and random evaluations have not been
+deferred or parallelized. These changes reduce preparation work; they do not
+establish a measured end-to-end speedup.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=preparation-diagnostics>Preparation diagnostics<a href=#preparation-diagnostics class=hash-link aria-label="Direct link to Preparation diagnostics" title="Direct link to Preparation diagnostics" translate=no>​</a></h3>
+<p>Enable <strong>Displays > OpenGL Rendering Properties > Log display preparation
+diagnostics</strong> for CPU preparation reports, including Java2D. The preference is
+off by default. <strong>Log OpenGL rendering diagnostics</strong> also enables preparation
+reports for OpenGL displays.</p>
+<p>Approximately every five seconds of display updates, <code>[Display preparation]</code>
+reports accepted and skipped preparation updates, average elapsed CPU-side time
+per accepted update, layer-data time, aspect time, drawing-facet time and
+draw-delegate time. It includes aspect/draw/primitive counts and totals per layer.
+Aspect times include their draws, and total preparation includes all nested work:
+these timings must not be added together. Default aspects contribute to aspect
+and primitive counts, not to GAML <code>draw</code> counts. Render-synchronization waits are
+reported separately and are not included in preparation time. Display statement
+stepping (notably chart data collection), display-level facet updates and snapshot
+export are outside this preparation timer.</p>
+<p>The counters are not allocation measurements or a claimed speedup. To measure
+allocation and garbage collection, capture the running GAMA JVM with Java Flight
+Recorder using the JDK's <code>jcmd</code> tool:</p>
+<div class="language-sh codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-sh codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token plain">jcmd &lt;GAMA_PID> JFR.start name=display-preparation settings=profile duration=30s filename=/absolute/path/display-preparation.jfr</span><br/></div></code></pre></div></div>
+<p>Inspect allocation samples and execution samples on the simulation/output-update
+thread separately from the OpenGL rendering thread. Compare the same model,
+population, display size and refresh policy after warm-up. Record synchronization
+mode too: time spent waiting for a frame is not CPU geometry preparation.
+UI behavior and end-to-end speed still need to be checked with the actual model.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=opengl-diagnostics>OpenGL diagnostics<a href=#opengl-diagnostics class=hash-link aria-label="Direct link to OpenGL diagnostics" title="Direct link to OpenGL diagnostics" translate=no>​</a></h3>
+<p>For performance investigation, enable <strong>Displays > OpenGL Rendering Properties >
+Log OpenGL rendering diagnostics</strong>. The preference is off by default. Roughly every
+five seconds while rendering, each display reports its backend and CPU elapsed
+render, visible-scene and picking times to the application process log (normally
+standard output). Picking time is the total for the interval, with the number
+of passes; render and scene times are averages per frame. Render time includes
+scene and picking work, but excludes viewport reshaping and the subsequent buffer swap. It measures
+CPU elapsed time, not GPU execution time; picking can include GPU readback waits.
+OpenGL4 submits frames without a forced frame-end GPU completion wait. Its CPU
+timings therefore measure submission rather than waiting for all submitted GPU work
+to finish; lower reported CPU times alone do not prove higher presentation FPS.</p>
+<p>OpenGL4 reports draw calls and uploaded buffer bytes per frame for the generic
+and mesh drawing paths, including any picking pass. These are partial counts:
+they exclude other paths such as text, textures and keystone rendering. Retained
+OBJ, primitive and admitted constant-color geometry buffers contribute upload bytes
+only when they are built, as do retained complex polygon fills (including textured fills).
+Compatible primitive strips use one indexed draw per pass.
+OpenGL4 also reports retained geometry-object replays per frame. Nonanimated
+world-layer geometry retains ordered drawing commands: camera and layer transforms,
+layer alpha and object-depth offsets remain live. Picking, adaptive text, meshes
+and resource traversal are not frozen by this cache. GPU buffers stay owned until
+command eviction or layer/display disposal. This reduces CPU geometry work, not
+the number of draws through that command cache.
+Separately, OpenGL4 automatically instances consecutive compatible sphere and
+point draws in layers composed entirely of opaque, filled, untextured, unbordered
+spheres and points. It preserves their traversal order, transforms, colors and
+lighting; layers containing other shapes or unsupported properties, wireframes,
+transparency and picking use the ordinary path. Instances are rebuilt during
+traversal, so refreshed geometry and appearance remain live. Diagnostics report
+instanced calls and instances per frame; performance depends on the scene and
+hardware.
+An additional retained multi-draw path handles nonanimated, opaque, untextured
+layers made entirely of lines and/or flat unbordered polygon fills. It packs
+compatible consecutive draws into shared buffers without reordering them or
+connecting separate road strips. Camera and layer matrices remain live; changed
+colors, lighting, widths or object-depth offsets invalidate reuse. Transparent,
+bordered, extruded, textured and picking paths fall back to ordinary traversal.
+Diagnostics report map multi-draw calls and the number of constituent drawings
+per frame separately. These batches reduce submission overhead but do not
+establish FPS parity with the fixed pipeline.
+Eligible refreshed map layers over 256 objects, and animated maps, instead stream
+ordered batches through renderer-owned buffers bounded to 12,288 emitted vertices
+and 1,024 drawing ranges per submission. They reuse the CPU/GPU buffer allocations,
+not the previous frame's geometry. Polygon tessellation remains cached; changes to
+geometry, colors, lighting and object transforms are applied on every traversal.
+Unsupported draws submit pending batches before using the ordinary path, preserving
+order. This path requires at least two objects and the same opaque, untextured,
+flat, unbordered map geometry as the retained path.</p>
+<p>In these eligible map layers, line widths greater than one use triangle ribbons
+expanded in screen space. Width is in <strong>framebuffer pixels</strong>, as for native OpenGL
+line widths, not world units or logical UI pixels; camera zoom does not scale it.
+Segments have butt ends, without added miter or round joins. Such maps use streaming
+even when static; static maps with native-width lines keep whole-layer retention.
+Sphere/point instancing remains separate and unchanged.
+Segments crossing the camera's eye plane use the ordinary path rather than expand
+an undefined screen-space direction.</p>
+<p>Outside eligible map batches, including picking, native OpenGL4 line widths remain
+limited by the driver. Requests outside its supported range use the nearest supported
+width and produce one warning per display; macOS forward-compatible contexts may
+support only one-pixel lines. No model facet or rendering preference is added.
+Both backends report hits and misses for their polygon tessellation cache; this
+is not a count for all renderer caches. Logging can be disabled globally through
+GAMA's <code>enable_logging</code> flag.</p>
+<p>OpenGL4 evaluates two-sided ambient/diffuse lighting at vertices, like legacy
+OpenGL. The resulting clamped material colors are interpolated across each triangle
+and then modulated by the texture. This avoids a per-pixel light loop on large
+raster rectangles and polygon surfaces. On coarse geometry, lighting therefore
+follows the fixed pipeline's interpolation rather than OpenGL4's former per-pixel
+shading. Unlit drawings skip lighting calculations. No model option is needed.</p>
+<p>When the OpenGL anti-z-fighting preference is enabled (the default), the
+renderers in depth-based mode also apply small visual Z offsets. The configured increment factor
+defaults to <code>0.05</code>; setting it to zero disables the offsets. World-layer
+offsets follow visible layer order, in model coordinates, and perspective
+drawings receive an additional offset based on their visible world-drawing
+order in the layer's local coordinates. The increment is divided by the larger
+of the visible world-layer and world-drawing counts, bounding the accumulated
+layer offset even when many layers contain no drawings. Orthographic drawings
+have no per-object increment. These are rendering adjustments, not changes to
+agent locations or geometry, and do
+not guarantee correct ordering of all coplanar objects. Screen layers neither
+use these world-depth offsets nor advance the world-layer offset. Moving the
+per-object offset outside individual object transforms also makes it consistent
+for scaled or rotated drawings and cached shapes; existing scenes that relied on
+the former behavior may look different.</p>
+<p>OpenGL4 discards fragments whose combined texture and vertex alpha is at or
+below <code>0.01</code>, matching the legacy OpenGL alpha-test threshold. This prevents
+nearly invisible texture pixels and mesh colors from obscuring other geometry.
+Partially transparent surfaces remain order-dependent; this cutout rule does
+not provide order-independent transparency.</p>
+<p>OpenGL4 also temporarily disables depth writes for translucent mesh layers,
+as it does for other translucent objects. Depth testing remains enabled, and
+the previous depth-write state is restored after the draw.</p>
+<p>OpenGL4 uses a separate single-sample color and depth buffer for picking.
+Visible fragments use per-pass IDs rather than their shaded colors, while
+fragments rejected by the alpha threshold remain unpickable. Picking samples
+one framebuffer pixel at the cursor. Text picking uses tessellated AWT outlines,
+which can differ slightly from the displayed graph-font glyphs.
+NEWT mouse coordinates are framebuffer pixels for camera and picking operations;
+display events and controls use logical viewport pixels. OpenGL4 picking does not
+apply the HiDPI scale a second time.
+Graph-font contours are normalized to JOGL's outer/inner winding convention before
+tessellation, preserving hollow glyphs such as Poppins zeros. This is independent
+of depth ordering and does not require a model option.</p>
+<p>Both OpenGL backends request a 24-bit depth buffer for the display and use a
+24-bit depth attachment when rendering through the keystone framebuffer.
+Depth precision still depends on the projection and clipping range, so this
+does not eliminate all z-fighting.</p>
+<p>For perspective displays, <code>z_near:</code> and <code>z_far:</code> are camera-space clipping
+distances in model units. When omitted, they default to one hundredth and one
+hundred times the largest environment dimension, respectively. To limit loss
+of depth precision, the effective near distance is at least <code>z_far / 100000</code>,
+even when a smaller <code>z_near:</code> was supplied. Orthographic displays instead use
+the fixed range from minus ten to plus ten times that dimension. These
+clipping planes do not change the world coordinates or layer ordering.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=placement-versus-contents>Placement versus contents<a href=#placement-versus-contents class=hash-link aria-label="Direct link to Placement versus contents" title="Direct link to Placement versus contents" translate=no>​</a></h2>
+<p><code>coordinates:</code> describes the layer rectangle. For <code>graphics</code> and <code>overlay</code>,
+<code>referential:</code> can independently select the interpretation of drawings:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">overlay</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#screen</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>referential:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#world</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.72</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.25</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>0.25</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token operator" style=color:rgb(46,93,78);font-style:bold>circle</span><span class="token punctuation" style=color:#393A34>(</span><span class="token number" style=color:rgb(125,125,125)>10</span><span class="token punctuation" style=color:#393A34>)</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>50</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p>Graphics and overlays default their contents to the placement mode, whether
+that mode is written explicitly or selected by the layer-type default.
+A default overlay has screen contents; a world overlay has world contents.</p>
+<p>For screen contents, <code>draw ... at:</code> and rectangular <code>size:</code> use the layer's
+width and height as their references, with the same threshold and opposite-edge
+position rules. Intrinsic geometry lengths, such as <code>circle(10)</code>, are pixels:
+they are not fractions. An omitted <code>at:</code> retains the drawing's usual location.
+Anchors continue to act on individual drawings; they do not reposition the
+layer frame.</p>
+<p>For world contents, locations and geometry lengths remain model units. A
+screen overlay fits them into its frame using one uniform scale, based on the
+environment extent, aligned to the upper-left corner. It does not recenter or
+clip the content. Other screen-positioned spatial layers use their existing
+per-axis layer scaling. Do not rewrite agent <code>location</code> values as fractions.
+No new clipping is introduced: drawings may intentionally overflow a frame.
+The existing limit of one overlay per display is unchanged; multiple named
+screen graphics layers can also be used for HUD drawings.</p>
+<p>World placement with screen contents is not supported. Neither are
+nonzero rotations of screen layers; rotate individual drawings instead.
+Nested species layers inherit the host layer's context and cannot specify an
+independent placement mode.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=chart-resolution-and-typography>Chart resolution and typography<a href=#chart-resolution-and-typography class=hash-link aria-label="Direct link to Chart resolution and typography" title="Direct link to Chart resolution and typography" translate=no>​</a></h3>
+<p>Charts default to <code>coordinates: #screen</code>. Their layout uses the layer's
+logical-pixel width and height, preserving rectangular aspect ratios. For
+OpenGL and OpenGL4, the chart bitmap is rendered relative to the native
+framebuffer density, including HiDPI/Retina scaling. Java2D draws JFreeChart
+charts directly into the target graphics rather than scaling a chart bitmap.
+Font sizes, line widths, layer placement and chart axes do not change when
+the raster resolution changes.</p>
+<p>The <strong>Chart raster scale</strong> preference in <strong>Displays / Default Chart Properties</strong>
+controls raster resolution relative to native density: <code>1</code> means native
+resolution, <code>1.5</code> (the default for new preferences) and <code>2</code> supersample, and
+values down to <code>0.1</code> reduce resolution for speed. A saved value equal to the
+2025 default is reset by the one-time preference migration; customized values
+are retained. Each raster is limited to 4096
+pixels per dimension and 8,388,608 pixels in total; larger charts reduce their
+raster scale uniformly without changing their logical layout. Two RGBA raster
+buffers use at most 64 MiB per chart, excluding GPU textures and chart data.</p>
+<p>Use the chart facet <code>quality:</code> to override this preference for one chart:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">chart</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Population"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>kind:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>series</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>quality:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>2</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">data</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Population"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>value:</span><span class="token plain"> </span><span class="token operator" style=color:rgb(46,93,78);font-style:bold>length</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">(</span><span class="token variable" style=color:rgb(28,125,180)>my_species</span><span class="token punctuation" style=color:#393A34>)</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p><code>quality:</code> accepts a finite integer or float from <code>0.1</code> to <code>2.0</code> inclusive,
+with the same native-resolution scale as the preference for raster-backed charts.
+It does not change directly drawn Java2D JFreeChart charts. Its expression is
+evaluated once at chart initialization. Omitting
+it keeps the chart linked to the preference; an explicit value does not alter
+the preference or other charts. Invalid values raise an error, rather than
+being clamped. Device density and the raster memory limits still apply.</p>
+<p>Java2D draws JFreeChart charts with the display's antialiasing setting; charts
+without a JFreeChart representation use a raster fallback. OpenGL chart textures use trilinear mipmap filtering to retain the
+benefits of supersampling when reduced on screen, without changing filtering
+for ordinary image textures. OpenGL4 explicitly generates the required mipmap
+levels in its core context, including after texture refreshes, rather than relying
+on compatibility-only automatic generation. BufferedImage textures are resolved
+through the renderer cache so refreshed charts cannot retain deleted or recycled IDs.
+Untextured OpenGL4 draws keep a complete neutral texture bound for core-profile
+sampler validation; the shader still disables texture sampling for these draws.
+World-placed charts still follow the camera; their
+raster size uses the layer's existing logical-pixel bookkeeping rectangle, not an adaptive
+perspective-projected bound. For fixed dashboard charts, keep screen placement.</p>
+<p>Default tick and legend fonts now follow the <strong>Default chart label font</strong>
+preferences (11 logical pixels by default), alongside axis labels. Titles
+remain bold with their separate font preferences. Chart padding and legend
+spacing separate text from the plot; existing palette, grid, background and
+line-thickness preferences remain in effect. Explicit <code>tick_font</code>,
+<code>legend_font</code>, <code>label_font</code> and <code>title_font</code> facets override these defaults.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=worked-example-one-world-two-mini-maps>Worked example: one world, two mini-maps<a href=#worked-example-one-world-two-mini-maps class=hash-link aria-label="Direct link to Worked example: one world, two mini-maps" title="Direct link to Worked example: one world, two mini-maps" translate=no>​</a></h3>
+<p>The referentials recipe uses a 200-by-100-unit environment and two
+240-by-160-pixel frames:</p>
+<table><thead><tr><th>Screen frame<th>Scale<th>World point <code>{100,50}</code> in local pixels<th>World <code>circle(20)</code><tbody><tr><td><code>graphics ... referential: #world</code><td>X: 1.2; Y: 1.6<td><code>{120,80}</code><td>Ellipse, radii 24 and 32 pixels<tr><td><code>overlay ... referential: #world</code><td>Uniform: 1.2<td><code>{120,60}</code><td>Circle, radius 24 pixels</table>
+<p>The overlay leaves 40 pixels of unused space below its 240-by-120-pixel
+world drawing; this is not a centered fit. Its origin is the frame origin.
+Neither declaration changes the agents' locations. A moving world point
+can be drawn directly in the main view and both mini-maps.</p>
+<p><code>#px</code> in these world-content drawings uses the content scale, not the
+camera's full-viewport scale. For a stretched frame it uses the smaller
+axis scale: <code>circle(6#px)</code> has radii 6 and 8 pixels in the graphics example,
+but 6 and 6 pixels in the uniform overlay. A scalar pixel-to-world
+conversion cannot cancel two different axis scales.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=overlay-ui-controls>Overlay UI controls<a href=#overlay-ui-controls class=hash-link aria-label="Direct link to Overlay UI controls" title="Direct link to Overlay UI controls" translate=no>​</a></h2>
+<p><code>ui_button</code>, <code>ui_switch</code>, <code>ui_radio</code> and <code>ui_slider</code> can be declared directly inside an
+overlay with screen placement and screen contents. They are drawn using the
+same graphics pipeline as the overlay, in Java2D, OpenGL and OpenGL4.
+See the <code>Display UI Controls.gaml</code> recipe and these additional recipes in
+<code>Recipes/Visualization/models</code>:</p>
+<ul>
+<li class=""><code>Display UI Controls - Interactions.gaml</code>: simulation actions change other
+controls' bindings, labels, accents and availability.</li>
+<li class=""><code>Display UI Controls - Four Styles.gaml</code>: four simultaneous simulations share
+one panel definition, with Liquid Glass-inspired, GAMA FlatButton, minimalist
+and Midnight Arcade styles supplied as simulation attributes. The glass style
+uses transparency, not native backdrop blur.</li>
+<li class=""><code>Display UI Controls - Simulation Toolbar.gaml</code>: experiment actions for
+play/pause, step, synchronization, reload and stop, with recreated toolbar
+icons and a real minimum-cycle-duration slider.</li>
+</ul>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">overlay</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>16</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>240</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>160</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Reset"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token plain">} </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">action</span><span class="token punctuation" style=color:#393A34>:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>reset_controls</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_switch</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Running"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>52</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_slider</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Speed"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>value:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>speed</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>min:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>0.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>max:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>100.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>step:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>1.0</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>92</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>216</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>40</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token variable" style=color:rgb(28,125,180)>speed</span><span class="token plain"> &lt;- </span><span class="token variable" style=color:rgb(28,125,180)>ui_value</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p><code>var:</code> binds a persistent writable boolean (switch or toggle button) or numeric variable (slider),
+not a temporary drawing variable.
+The binding is assigned before an optional handler runs. <code>value:</code> instead
+reads an expression and requires a change handler; no assignment is automatic.
+These facets are mutually exclusive. A momentary button needs <code>action:</code> or a final block;
+switches, toggle buttons and sliders accept <code>on_change:</code> or a final block, not both.
+Handler facets accept an argument-free action or an inline block.
+Inline handlers and named actions execute in the context selected by the enclosing
+output: the owning simulation by default, or the experiment for <code>output of: experiment</code>
+(<code>permanent</code>). Use <code>experiment.</code> or <code>ask experiment</code> to invoke experiment actions from
+a simulation-owned output. In multi-simulation experiments, <code>experiment.simulation</code>
+can refer to a different simulation from the display's owner; use <code>self</code> for the
+simulation that owns a simulation output.
+The typed local <code>ui_value</code> (<code>bool</code> for switches and toggle buttons, <code>float</code> for sliders) is available
+in a value control's inline handler or final block. It is not declared in the
+model, a separately declared named action or the enclosing overlay.</p>
+<p><code>at:</code> and <code>size:</code> use the overlay's screen dimensions: magnitudes below 1
+are fractions, otherwise logical pixels. Negative positions count from the
+opposite edge. The default size is <code>{160,28}</code> and the default anchor is
+<code>#top_left</code>; <code>anchor:</code> follows drawing anchors (Y = 1 means top).
+All controls accept these appearance and interaction facets:</p>
+<table><thead><tr><th>Facet<th>Meaning<th>Default<tbody><tr><td><code>background:</code><td>Background colour; <code>nil</code> means transparent<td><code>nil</code><tr><td><code>color:</code><td>Text colour, or <code>#adaptive</code> for scene-dependent black/white text<td><code>#adaptive</code>, including when inactive<tr><td><code>accent:</code><td>Slider tracks, switch indicators and button interaction highlights<td>GAMA neutral: <code>rgb(102, 114, 126)</code><tr><td><code>border:</code><td>Border colour; explicit <code>nil</code> means no border<td><code>accent:</code> for buttons (momentary or toggle); <code>nil</code> for switches, radios and sliders<tr><td><code>rounded:</code><td>Capsule outline when true; FlatButton-style corners (8 logical-pixel arc) when false<td><code>true</code><tr><td><code>active:</code><td>Accepts pointer interaction; <code>false</code> leaves the control visible<td><code>true</code><tr><td><code>font:</code><td>Label font<td>Helvetica, 14</table>
+<p>An explicit <code>color:</code> remains unchanged when inactive. <code>active:</code> replaces the
+initial implementation's <code>enabled:</code> facet.</p>
+<p><code>#adaptive</code> is the default text colour for buttons, switches and sliders,
+including toggle buttons. Omitting <code>color:</code> is equivalent to
+<code>color: #adaptive</code>; an explicit colour overrides this behaviour.
+Previously, omitted colours used dark slate (<code>rgb(34, 43, 61)</code>) or muted
+slate when inactive (<code>rgb(110, 117, 129)</code>); specify those colours explicitly
+if needed. At render time, each label samples the actual scene pixels
+under its text bounds and composites any defined overlay background, then
+its own control background, using their rendered opacity. Omitted or <code>nil</code>
+backgrounds add nothing; opaque backgrounds replace the underlying pixels,
+while translucent backgrounds blend with them. Backgrounds only affect pixels
+inside their frame or rounded control shape, so overflowing text still uses
+the pixels beneath it. Hovered, pressed and checked control fills are included.
+Images, shadows and other overlay contents do not influence the choice.
+Sliders resolve their label and numeric value independently.
+The renderer chooses black or white from the composited
+relative luminance, with a small hysteresis band to avoid flickering around
+the contrast crossover. It updates on every rendered frame, including camera
+changes, and remains adaptive when inactive.</p>
+<p>Sampling uses overlay-local logical pixels, mapped to the backing image or
+native OpenGL viewport. Java2D and image displays preserve a pre-overlay scene;
+OpenGL and OpenGL4 share one bounded scene readback per adaptive overlay, not
+one readback per label. Explicit constant non-adaptive colours keep the
+existing rendering path without a scene capture when no other control needs
+adaptive text. Java2D also prepares a scene capture
+for dynamic control text colours, so they can switch to <code>#adaptive</code> without
+evaluating the expression twice. <code>#adaptive</code> has no fixed RGB components: it
+is supported for control text and <code>draw</code> text, not <code>accent:</code>, <code>border:</code>,
+<code>background:</code> or non-text drawings.</p>
+<p>Ordinary text can explicitly request the same black/white contrast selection:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"A readable label"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>20</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>40</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#adaptive</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p>This works in world and screen coordinates, in Java2D, OpenGL and OpenGL4.
+It samples the pixels already rendered beneath the text at that point in the
+layer/drawing order, including frame backgrounds and earlier drawings. Camera,
+layer and text transforms determine the sampling area. Adaptive foregrounds
+are unlit; an explicit ordinary border color remains unchanged.</p>
+<p><strong>Ordinary text does not default to <code>#adaptive</code>.</strong> The contrast calculation
+samples at most 24 by 24 pixels, but OpenGL must resolve and read back scene
+pixels for each adaptive draw string (each line for multiline text). Readbacks
+can stall the GPU, especially for large populations with many labels. Sampled
+images are bounded to 256 pixels on their longest side, but this does not
+eliminate synchronization cost. Static layers containing adaptive text must
+also redraw their text colors when the scene changes. Use an explicit color
+for high-volume labels. Java2D samples its image-backed frame without a GPU
+readback; dynamic draw colors prepare that frame so they can switch to
+<code>#adaptive</code> without reevaluating the color expression.</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Reset"</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">action</span><span class="token punctuation" style=color:#393A34>:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>reset_controls</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_switch</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Running"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_slider</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Speed"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>speed</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>min:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>0.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>max:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>100.0</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Fixed text colour"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#black</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">action</span><span class="token punctuation" style=color:#393A34>:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>reset_controls</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p>An omitted or <code>nil</code> background draws no control fill or shadow, including
+while hovered, pressed or checked. Labels, borders, slider tracks and switch
+indicators remain visible. Set an explicit translucent <code>background:</code> to
+enable the glass-style fill and shadow; rounded corners and interaction
+indicators are independent of that background.</p>
+<p>Controls use fully rounded capsule edges by default. <code>rounded: false</code> uses
+the FlatButton geometry: a rectangle with an 8 logical-pixel corner arc,
+clamped for very small controls. The fill, shadow and border
+and adaptive-text background follow this outline; switch indicators and slider
+thumbs retain their usual shapes. Contents remain inset in both modes. Horizontal
+padding is at least 18 logical pixels on normal-sized controls and grows
+with their height; compact widths reduce it proportionally. Slider thumbs
+stay inside this padding at both ends, and pointer values use the same
+padded track as the rendering. These insets do not change the declared <code>size:</code>
+or input bounds.</p>
+<p><code>accent:</code> applies to all three controls, including non-image toggle buttons. It is
+evaluated on each redraw, independently of <code>color:</code> and <code>background:</code>.
+Its alpha is preserved when deriving highlights; inactive indicators
+use a lower opacity of the same accent colour. <code>accent: nil</code> is invalid.
+For example:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Reset"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>accent:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#teal</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">action</span><span class="token punctuation" style=color:#393A34>:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>reset_controls</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_switch</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Running"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>accent:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#teal</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_slider</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Speed"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>speed</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>min:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>0.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>max:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>100.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>accent:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#teal</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p>Buttons are momentary by default. <code>toggle: true</code> makes a button remain checked
+until its next activation, using a boolean binding instead of hidden widget state:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Running"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>toggle:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>true</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>border:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#gray</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token facet" style=color:rgb(154,72,71)>background:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#white</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>color:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#black</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>active:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>true</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Running"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>toggle:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>true</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>value:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>on_change:</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token variable" style=color:rgb(28,125,180)>running</span><span class="token plain"> &lt;- </span><span class="token variable" style=color:rgb(28,125,180)>ui_value</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p><code>toggle:</code> must be constant. Toggle buttons use <code>on_change:</code>, not <code>action:</code>,
+and update their binding on release inside the button, before invoking the handler.
+The accent-coloured border indicates the hovered, pressed or checked state.</p>
+<p>For a simulation-owned output, explicitly address the owning experiment when
+invoking its execution controls:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Play / Pause"</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ask</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">experiment</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">if</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">status</span><span class="token plain"> = </span><span class="token string" style=color:rgb(116,167,251)>"PAUSED"</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>play</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> } </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">else</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>pause</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Step"</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ask</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">experiment</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>step_once</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> } }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Sync / async"</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ask</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">experiment</span><span class="token plain"> {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">        </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">if</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>is_synchronized</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>desynchronize</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> } </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">else</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>synchronize</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Reload"</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ask</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">experiment</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>reload</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> } }</span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_button</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Stop"</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ask</span><span class="token plain"> </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">experiment</span><span class="token plain"> { </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">do</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>die</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"> } }</span><br/></div></code></pre></div></div>
+<p><code>step_once</code> requests one cycle; synchronization controls whether execution waits
+for outputs. <code>reload</code> recreates the current run, and <code>die</code> closes this experiment
+and its views, returning to modeling. Play/Pause and Step affect all simulations
+controlled by this experiment. Image facets remain supported.
+The example uses a combined Play/Pause icon and a fixed Sync/async icon; these
+icons do not mirror the native toolbar's checked or running-state appearance.
+For duration, bind a slider to the experiment's <code>minimum_cycle_duration</code>
+(seconds); this changes real scheduling, not the model's simulated <code>step</code> duration.</p>
+<p>Buttons accept <code>image:</code>, <code>image_pressed:</code>, <code>image_hover:</code> and, when <code>toggle: true</code>,
+<code>image_checked:</code>. Each accepts an image provider, an image file or a path,
+or <code>nil</code> to omit that image. Declaring any image facet makes the button image-only,
+even if its current value is <code>nil</code>: no label, background, shadow or border is drawn.
+Appearance facets (<code>color:</code>, <code>font:</code>, <code>accent:</code>, <code>background:</code>, <code>border:</code> and
+<code>rounded:</code>) are ignored. The selected image is centered in <code>size:</code> and scaled
+proportionally to fit, without stretching, padding, tinting or rounded clipping.
+Its own transparency is preserved. The full declared rectangle remains clickable;
+<code>active:</code>, toggle bindings and handlers continue to work normally.
+While active, a supplied pressed image has priority over hover, then checked,
+then the default image. An omitted checked image falls back to <code>image_pressed:</code>,
+then <code>image:</code>. If <code>image_hover:</code> is omitted or evaluates to <code>nil</code>, hovering
+multiplies the checked/default fallback image by <code>#lightgray</code>, preserving alpha
+and leaving the original image untouched. An explicit pressed image still takes
+priority. To keep the original hover appearance, supply that image explicitly
+as <code>image_hover:</code>. Inactive buttons use only their checked/default appearance.
+If no image resolves for the current state, the button is invisible but retains
+its declared interaction bounds.</p>
+<p>Slider limits default to 0 and 100. An omitted step disables snapping for float
+bindings and uses a step of 1 for integer bindings; an explicit step must be positive.
+Integer bindings also require integer bounds and steps. Steps are measured from
+the minimum, with the maximum also reachable.</p>
+<p><code>continuous:</code> controls when slider changes are applied, independently of <code>step:</code>.
+It defaults to <code>false</code>: dragging only previews the value, and release commits it.
+With <code>continuous: true</code>, pressing or dragging commits each changed value immediately,
+assigning <code>var:</code> before invoking its optional handler, or invoking the required handler
+for <code>value:</code>. Repeated pointer events at the same value and release without a new value
+do not invoke duplicate handlers.</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_slider</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Shared zoom"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>factor</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>min:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>0.1</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>max:</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>2.0</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>continuous:</span><span class="token plain"> </span><span class="token boolean" style=color:rgb(125,125,125)>true</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p><code>ui_radio</code> displays a label and a switch-style circle on the right: a soft
+accent ring with a white inset when unchecked, and a full-accent ring with a
+centered accent dot when checked. It requires a writable boolean <code>var:</code> and
+a non-empty string <code>group:</code>. Group names are local to an overlay, not shared
+across overlays or displays.</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_radio</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Icons"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>use_icons</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>group:</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"ant_display"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">ui_radio</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Agent states"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>var:</span><span class="token plain"> </span><span class="token variable" style=color:rgb(28,125,180)>display_state</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>group:</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"ant_display"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token plain"> </span><span class="token number" style=color:rgb(125,125,125)>52</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><br/></div></code></pre></div></div>
+<p>On release inside a radio, its binding becomes <code>true</code> and all other radios in
+the same group become <code>false</code>, including inactive radios. Clicking the selected
+radio does not uncheck it. All bindings are updated before the changed radios'
+optional <code>on_change:</code> handlers (or final blocks) run; <code>ui_value</code> contains each
+radio's new boolean value. Unchanged radios do not invoke a handler.
+An initial group with no selection is allowed. Initialize at most one binding
+to <code>true</code>; model-side writes are not automatically normalized. Only radios
+present in the overlay's current drawing participate in selection. Use a
+different boolean variable for each option; <code>value:</code> is not supported.
+The radio's outer control is borderless and transparent by default, like a
+switch; its circle remains visible independently of <code>border:</code> and <code>background:</code>.</p>
+<p>This first implementation uses left-pointer press/release. Buttons activate
+on release inside their bounds; switches and toggle buttons toggle on release inside; sliders
+preview while dragging and commit on release, including outside their bounds, unless
+<code>continuous: true</code> applies their changes during press and drag.
+Leaving the display or losing focus cancels capture without a further commit;
+values already applied by a continuous slider are not rolled back.
+Changing a captured control's bounds, range, active state or <code>continuous:</code> mode also
+cancels capture. Changing its bound value cancels a pending release-only change,
+but does not cancel a continuous drag, which keeps its pointer-controlled preview.
+Control drags do not pan the display or move the camera. Generic input
+listeners still observe the original input stream. No callback runs while
+the control is being drawn. Keyboard focus, keyboard activation and
+accessibility support are not yet implemented; this is not a replacement for
+native accessible application controls.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=contextual-constants>Contextual constants<a href=#contextual-constants class=hash-link aria-label="Direct link to Contextual constants" title="Direct link to Contextual constants" translate=no>​</a></h2>
+<p><code>#display_width</code> and <code>#display_height</code> always return the visible viewport
+dimensions in logical pixels, independent of zoom, layer placement and contents.
+In graphical scopes, including <code>event</code> blocks, they refer to that scope's
+display. Outside graphics they refer to the frontmost display, or return <code>0</code>
+when none exists. They never describe an overlay's local size.</p>
+<p>This replaces the historical world-context interpretation as the zoomed world's
+pixel extent. Multiplying by <code>#zoom</code> scales a viewport length; it does not
+necessarily recover that historical extent because aspect-ratio fitting,
+letterboxing and camera projection also affect the world.</p>
+<p><code>#px</code> remains contextual: it is <code>1</code> in a screen evaluation context and converts
+a logical pixel to model units in a world context.</p>
+<p>For placement facets, the context is the layer's <code>coordinates:</code>. For drawing
+contents, it is the content mode. Thus a screen-placed world-content mini-map
+uses <code>#px = 1</code> in its frame facets but a pixel-to-world conversion in
+its drawings. Its display dimensions remain viewport dimensions in both.</p>
+<p>An <code>event</code> block does not inherit a drawing layer's referential. Pair viewport
+dimensions with <code>#mouse_location_in_display</code> for viewport calculations, and
+use <code>#mouse_location_in_world</code> for world calculations. Point arithmetic does
+not automatically convert one coordinate system to the other.</p>
+<p>Constants are contextual <strong>when expressions are evaluated</strong>. A value computed
+earlier in a global variable is an ordinary stored number or point; moving it
+into a screen layer does not reevaluate its original expression.</p>
+<p>Unit metadata is not retained by ordinary numbers or point components.
+In particular, <code>0.5#px</code> evaluates to <code>0.5</code> in a screen context and is then
+indistinguishable from a 50-percent positional component. Use unambiguous
+pixel values of magnitude at least 1 for screen <code>at:</code>, <code>position:</code> and
+rectangular <code>size:</code>. This convention does not provide subpixel absolute
+placement through those facets.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=worked-example-numbers-are-not-unit-bearing-values>Worked example: numbers are not unit-bearing values<a href=#worked-example-numbers-are-not-unit-bearing-values class=hash-link aria-label="Direct link to Worked example: numbers are not unit-bearing values" title="Direct link to Worked example: numbers are not unit-bearing values" translate=no>​</a></h3>
+<p>In the units recipe, the reference panel is exactly 400 pixels wide:</p>
+<table><thead><tr><th>Drawing expression<th>Local X in pixels<tbody><tr><td><code>at: {0.5, 58}</code><td>200<tr><td><code>at: {1, 100}</code><td>1<tr><td><code>at: {1.0, 142}</code><td>1<tr><td><code>at: {0.5#px, 184}</code><td>200</table>
+<p>The two pairs line up vertically. A rectangle with
+<code>size: {0.2,16}</code> is 80 by 16 pixels in that panel. By contrast,
+<code>circle(0.5)</code> has a half-pixel intrinsic radius, not a 50-percent radius.
+The separate <code>size: {1,1}</code> frame is one pixel wide and high, but its
+drawings intentionally extend outside it.</p>
+<p>The constants recipe stores <code>20#px</code> globally before drawing. That stored
+world-context number is not necessarily 20 when subsequently used as a
+screen position. Keep contextual expressions in the layer where they are
+meant to be evaluated; do not cache pixel-to-world conversions globally
+for reuse by displays with different dimensions.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=mouse-coordinates>Mouse coordinates<a href=#mouse-coordinates class=hash-link aria-label="Direct link to Mouse coordinates" title="Direct link to Mouse coordinates" translate=no>​</a></h2>
+<p>The new names make their fixed meanings explicit:</p>
+<table><thead><tr><th>Constant<th>Meaning<th>Existing equivalent<tbody><tr><td><code>#mouse_location_in_world</code><td>World/model location<td><code>#user_location</code>, <code>#user_location_in_world</code><tr><td><code>#mouse_location_in_display</code><td>Display-viewport pixel location, from the top-left<td><code>#user_location_in_display</code></table>
+<p>The old <code>#mouse_world_location</code> and <code>#mouse_screen_location</code> names remain aliases
+for compatibility; new models should use the consistent <code>*_location_in_*</code> names.
+Both OpenGL backends normalize native mouse events to logical viewport pixels
+using the native surface scale, so mouse positions and overlay hit areas agree
+on HiDPI displays. Camera picking still uses physical framebuffer pixels internally.</p>
+<p>These constants do not change meaning with <code>coordinates:</code>. A screen mouse
+location is relative to the viewport, not automatically to an overlay origin.
+Subtract the overlay origin before using it as a local drawing location.</p>
+<p>Input callback snapshots take precedence. Otherwise a graphical scope reads
+its own display surface; scopes without a graphics surface retain the GUI's
+last-known mouse fallback. World mouse coordinates in 3D retain the existing
+projection convention; they do not become a picked point on arbitrary
+geometry.</p>
+<p>For the mouse recipe's overlay at <code>{16,16}</code>, a viewport pointer at
+<code>{116,76}</code> has local coordinates <code>{100,60}</code>. Panning changes the world
+coordinate beneath that pointer, not this subtraction. A click records
+both mouse aliases from the same event; all displays show the shared
+recorded values, while their live values refer to their own surfaces.
+Local coordinates may be negative outside the panel. If reused in a
+screen <code>at:</code> facet, they still pass through the usual threshold and
+opposite-edge rules; the mouse constant does not carry special units.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=fonts-and-backend-expectations>Fonts and backend expectations<a href=#fonts-and-backend-expectations class=hash-link aria-label="Direct link to Fonts and backend expectations" title="Direct link to Fonts and backend expectations" translate=no>​</a></h2>
+<p>Font sizes retain their existing nominal typographic meaning:
+<code>font("Helvetica", 18)</code> is not 18 percent in a screen layer or 18 world units
+in a world layer. Font objects remain reusable between contexts. The actual
+glyph box is not the nominal size. Perspective text, world scaling, font
+metrics, HiDPI and backend-specific rendering remain distinct concerns; this
+change does not introduce a new font-unit system or promise pixel-identical
+glyphs across renderers.</p>
+<p>The text recipe draws the same <code>font("SansSerif",16)</code> in world and screen
+contexts and places nine anchor labels around red reference dots. The dot
+identifies the requested <code>at:</code> position; the anchor identifies which point
+of the text box meets it. An anchor such as <code>#bottom_right</code> is not a
+layer-placement anchor and does not change the panel's position. A
+fractional <code>at:</code> can move a label when a panel resizes without changing
+the font's nominal size.</p>
+<p>Perspective text anchors use the visible
+glyph-outline bounds, including italic bearings and descenders. Leading and
+trailing whitespace do not enlarge those bounds. Text rotation in Java2D
+now uses the requested anchor position as its pivot, as in OpenGL, rather
+than the center of the text rectangle. These rules also apply when the
+coordinate mode is selected by default.</p>
+<p>Multiline text uses font line metrics for the distance between lines, not
+the number of world units in a glyph's pixel height. Empty lines consume
+one line step, and both LF and CRLF line endings are supported. Each line
+uses the requested anchor independently; this is not paragraph/block
+alignment. Rendering does not change the supplied <code>at:</code> point. A screen
+frame therefore cannot accidentally change the placement of a later draw
+which reuses the same point.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=text-parity-baseline>Text parity baseline<a href=#text-parity-baseline class=hash-link aria-label="Direct link to Text parity baseline" title="Direct link to Text parity baseline" translate=no>​</a></h3>
+<p>The following describes implemented paths, not completed visual acceptance:</p>
+<table><thead><tr><th>Feature<th>Java2D<th>OpenGL<th>OpenGL4<tbody><tr><td>Perspective-text anchors<td>Visible AWT glyph bounds<td>Visible AWT outline bounds<td>Graph glyph bounds for plain flat text; AWT bounds for decorated/extruded text<tr><td>Multiline spacing<td>Font line height in display pixels<td>Same nominal line height converted to model units<td>Shared OpenGL scene-building path<tr><td>Border and wireframe<td>Glyph outline<td>AWT outline<td>AWT outline for perspective text, instead of silently drawing a filled graph glyph<tr><td>Extrusion<td>Flat text; depth has no effect<td>AWT outline for caps and sides<td>The same AWT outline for caps and sides; GLU resolves separate letters and holes<tr><td>Non-perspective labels<td>Same 2D text path<td>Historical GLUT bitmap path: restricted fonts/sizes and no general anchor support<td>Graph-font billboard path<tr><td>Font fallback<td>AWT/system<td>AWT/system, except GLUT bitmaps<td>System/bundled graph fonts for plain flat text; AWT for outline text</table>
+<p>Font substitution can still make plain and decorated OpenGL4 labels differ.
+OpenGL's bitmap labels, complex-script shaping, HiDPI rasterization and
+paragraph alignment are not claimed to have full parity. The text experiment in
+<code>OpenGL Comparison - Rendering.gaml</code> exposes the outline and multiline changes without
+requiring renderer-specific sizes in the model.</p>
+<p>The coordinate pipeline is shared by Java2D, OpenGL and OpenGL4, including image
+rendering. Visual acceptance should compare their behavior under resizing,
+zoom, panning, HiDPI and inherited displays. Screen layer rotation remains
+unsupported as described above.</p>
+<p>In the overview recipe, the main grey world should move with the camera.
+The HUD, mini-map frame and chart must remain at their viewport positions.
+The two blue markers represent the same world location, with different
+scales. The mini-map's uniform fit can leave white space below or beside its
+square world when its frame is not square. The chart plots X in model units
+from 0 to 100, not an unbounded cycle counter.</p>
+<p>Screen rendering uses an independent orthographic projection and identity
+model-view matrix; both stacks are restored before the next layer. OpenGL
+chart textures retain the frame's aspect ratio when applying the chart-quality
+resolution setting, rather than stretching a square chart into a rectangle.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=dedicated-openglopengl4-comparisons>Dedicated OpenGL/OpenGL4 comparisons<a href=#dedicated-openglopengl4-comparisons class=hash-link aria-label="Direct link to Dedicated OpenGL/OpenGL4 comparisons" title="Direct link to Dedicated OpenGL/OpenGL4 comparisons" translate=no>​</a></h3>
+<p>The <code>Display Coordinates*.gaml</code> tutorials compare Java2D with OpenGL. OpenGL4
+comparisons are grouped separately in <code>Recipes/Visualization/models</code>:</p>
+<table><thead><tr><th>Model<th>Experiments<tbody><tr><td><code>OpenGL Comparison - Coordinates.gaml</code><td>World/HUD/mini-map/chart overview; pixels, fractions and world-content fitting; threshold and contextual constants; grid/species/agents screen frames; image/mesh/chart frames; nine text anchors and pointer events; world overlay and omitted frame sizes; full-viewport chart<tr><td><code>OpenGL Comparison - Rendering.gaml</code><td>Multiline text and italic bearings; holes, concave polygons, depth and transparency; lighting and textures; the wide-grid regression and moving agents; elevated mesh and image orientation; fixed/relative chart raster quality; separate world extrusion and billboard labels<tr><td><code>OpenGL Comparison - Ants.gaml</code><td>Imported Ant Foraging classic, SVG/HUD and textured-terrain/3D-ant experiments, each with an OpenGL4 sibling</table>
+<p>Each comparison experiment launches only an OpenGL/OpenGL4 pair. The OpenGL4
+display inherits the OpenGL scene instead of duplicating its layers or data.
+The ant comparison imports the existing demo rather than copying its behavior
+or assets; the original demo uses OpenGL. The standalone Grid Rendering recipe
+remains an OpenGL regression example; its paired counterpart is in the rendering
+comparison model.</p>
+<p>Experiment-panel text explains the purpose, actions to try, expected results,
+minimum viewport size for fixed panels, and known renderer differences.
+Use equally sized viewports and matching camera angles before judging parity.
+These are shared-simulation visual comparisons, not performance benchmarks.
+They do not promise identical font substitution, transparency ordering or
+photometric shading, and do not replace visual acceptance.</p>
+<p>The only positioned nested species declaration, <code>prey_in_shelter</code> in
+<code>Predators, Preys and Shelters.gaml</code>, intentionally inherits its host's world
+context; independent nested modes are unsupported. The placement recipe
+demonstrates that default graphics match explicit world graphics and default
+overlays match screen graphics, with no third interpretation.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=migrating-existing-models>Migrating existing models<a href=#migrating-existing-models class=hash-link aria-label="Direct link to Migrating existing models" title="Direct link to Migrating existing models" translate=no>​</a></h2>
+<p>Migrate intent, not syntax mechanically:</p>
+<ol>
+<li class="">Classify each layer's placement and contents separately.</li>
+<li class="">Replace historical full-extent components of <code>1</code> with an omitted size or
+explicit contextual display dimensions.</li>
+<li class="">Keep world-agent positions in model units; remove pixel-to-world
+conversions only from genuinely screen-space expressions.</li>
+<li class="">Review stored <code>#px</code> values, negative offsets and intentional overflow.</li>
+<li class="">Compare inherited displays independently; do not use the frontmost display
+as the source for viewport dimensions or mouse positions.</li>
+</ol>
+<p>For a genuinely pixel-based historical HUD, the migration is:</p>
+<div class="language-gaml codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#282A36;--prism-background-color:#FFFFFF><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-gaml codeBlock_bY9V thin-scrollbar" style=color:#282A36;background-color:#FFFFFF><code class=codeBlockLines_e6Vv><div class=token-line style=color:#282A36><span class="token comment" style=color:rgb(63,127,95);font-style:italic>// Historical source only: there is no compatibility mode for the old interpretation.</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">overlay</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.02</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>0.02</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.96</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>100</span><span class="token constant" style="color:rgb(0, 0, 0)">#px</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Status"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token constant" style="color:rgb(0, 0, 0)">#px</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>26</span><span class="token constant" style="color:rgb(0, 0, 0)">#px</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div><div class=token-line style=color:#282A36><span class="token plain" style=display:inline-block></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token comment" style=color:rgb(63,127,95);font-style:italic>// After: fractional viewport placement, pixel height and local pixel drawings.</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain"></span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">overlay</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>coordinates:</span><span class="token plain"> </span><span class="token constant" style="color:rgb(0, 0, 0)">#screen</span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold"> </span><span class="token facet" style=color:rgb(154,72,71)>position:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.02</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>0.02</span><span class="token plain">} </span><span class="token facet" style=color:rgb(154,72,71)>size:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>0.96</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>100</span><span class="token plain">} {</span><br/></div><div class=token-line style=color:#282A36><span class="token plain">    </span><span class="token statement" style="color:rgb(127,0, 85);font-style:bold">draw</span><span class="token plain"> </span><span class="token string" style=color:rgb(116,167,251)>"Status"</span><span class="token plain"> </span><span class="token facet" style=color:rgb(154,72,71)>at:</span><span class="token plain"> {</span><span class="token number" style=color:rgb(125,125,125)>12</span><span class="token punctuation" style=color:#393A34>,</span><span class="token number" style=color:rgb(125,125,125)>26</span><span class="token plain">}</span><span class="token punctuation" style=color:#393A34>;</span><span class="token plain"></span><br/></div><div class=token-line style=color:#282A36><span class="token plain">}</span><br/></div></code></pre></div></div>
+<p>Do not make the same replacement for a mini-map drawing agent <code>location</code>
+values: select <code>referential: #world</code> instead. Review hand-written factors
+such as <code>location / 3</code> together with the new frame scale, rather than
+scaling twice. Likewise, keep a map and its hover calculations in world
+coordinates when moving only its status panel into screen coordinates.
+Intentional overflow, world-depth drawings and rounded-frame behavior
+need explicit review before migrating an existing overlay.</div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href=https://github.com/gama-platform/gama/wiki/DisplayCoordinates/_edit target=_blank rel="noopener noreferrer" class=theme-edit-this-page><svg fill=currentColor height=20 width=20 viewBox="0 0 40 40" class=iconEdit_Z9Sw aria-hidden=true><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"/></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#graphics-the-worlds-aspect-or-a-screen-information-layer class="table-of-contents__link toc-highlight">Graphics: the world's aspect or a screen information layer</a><li><a href=#runnable-examples class="table-of-contents__link toc-highlight">Runnable examples</a><li><a href=#compatibility-and-defaults class="table-of-contents__link toc-highlight">Compatibility and defaults</a><li><a href=#screen-placement class="table-of-contents__link toc-highlight">Screen placement</a><li><a href=#world-placement class="table-of-contents__link toc-highlight">World placement</a><ul><li><a href=#map-ordering-in-opengl class="table-of-contents__link toc-highlight">Map ordering in OpenGL</a><li><a href=#static-layers-and-visibility class="table-of-contents__link toc-highlight">Static layers and visibility</a><li><a href=#cpu-side-display-preparation class="table-of-contents__link toc-highlight">CPU-side display preparation</a><li><a href=#evaluated-drawing-commands-and-renderer-ownership class="table-of-contents__link toc-highlight">Evaluated drawing commands and renderer ownership</a><li><a href=#preparation-diagnostics class="table-of-contents__link toc-highlight">Preparation diagnostics</a><li><a href=#opengl-diagnostics class="table-of-contents__link toc-highlight">OpenGL diagnostics</a></ul><li><a href=#placement-versus-contents class="table-of-contents__link toc-highlight">Placement versus contents</a><ul><li><a href=#chart-resolution-and-typography class="table-of-contents__link toc-highlight">Chart resolution and typography</a><li><a href=#worked-example-one-world-two-mini-maps class="table-of-contents__link toc-highlight">Worked example: one world, two mini-maps</a></ul><li><a href=#overlay-ui-controls class="table-of-contents__link toc-highlight">Overlay UI controls</a><li><a href=#contextual-constants class="table-of-contents__link toc-highlight">Contextual constants</a><ul><li><a href=#worked-example-numbers-are-not-unit-bearing-values class="table-of-contents__link toc-highlight">Worked example: numbers are not unit-bearing values</a></ul><li><a href=#mouse-coordinates class="table-of-contents__link toc-highlight">Mouse coordinates</a><li><a href=#fonts-and-backend-expectations class="table-of-contents__link toc-highlight">Fonts and backend expectations</a><ul><li><a href=#text-parity-baseline class="table-of-contents__link toc-highlight">Text parity baseline</a><li><a href=#dedicated-openglopengl4-comparisons class="table-of-contents__link toc-highlight">Dedicated OpenGL/OpenGL4 comparisons</a></ul><li><a href=#migrating-existing-models class="table-of-contents__link toc-highlight">Migrating existing models</a></ul></div></div></div><br/></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Community</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=https://github.com/gama-platform target=_blank rel="noopener noreferrer"><i class="fab fa-github"></i> Github <i class="fa fa-arrow-up-right-from-square"></i></a><li class=footer__item><a class=footer__link-item href=https://www.facebook.com/GamaPlatform/ target=_blank rel="noopener noreferrer"><i class="fab fa-facebook"></i> Facebook <i class="fa fa-arrow-up-right-from-square"></i></a><li class=footer__item><a class=footer__link-item href=https://www.linkedin.com/company/gama-platform target=_blank rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn <i class="fa fa-arrow-up-right-from-square"></i></a><li class=footer__item><a class=footer__link-item href=https://www.youtube.com/channel/UCWJ1kWGDDI-9u2f2uD0gcaQ target=_blank rel="noopener noreferrer"><i class="fab fa-youtube"></i> Youtube <i class="fa fa-arrow-up-right-from-square"></i></a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Mailing list</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=https://groups.google.com/forum/#!forum/gama-platform target=_blank><i class="fas fa-envelope"></i> For Users<br>gama-platform@googlegroups.com</a><li class=footer__item><a class=footer__link-item href=https://groups.google.com/forum/#!forum/gama-dev target=_blank><i class="fas fa-envelope"></i> For Developers<br>gama-dev@googlegroups.com</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Licence</div><ul class="footer__items clean-list"><li class=footer__item>
+                  <p>
+                    Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+                  </p>
+                <li class=footer__item>
+                  <p>A copy of the license is included <a href=https://github.com/gama-platform/gama/wiki/LICENSE.md style=display:initial>here</a>, in the repository of the wiki content.</p>
+                </ul></div></div><div class="footer__bottom text--center"><div class=margin-bottom--sm><img src=/img/gama-logo.png class="footer__logo themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/img/gama-logo.png class="footer__logo themedComponent_mlkZ themedComponent--dark_xIcU"/></div><div class=footer__copyright>Copyright (C) - 2026 GAMA Platform.</div></div></div></footer></div></body>
